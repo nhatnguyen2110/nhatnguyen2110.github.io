@@ -1,0 +1,2330 @@
+{
+  "id": "trang-chu",
+  "name": "Tổng hợp thông tin về Gỗ",
+  "keywords": "tổng hợp thông tin về gỗ",
+  "children": [
+    {
+      "id": "go-tu-nhien",
+      "name": "Gỗ Tự Nhiên",
+      "keywords": "gỗ tự nhiên",
+      "children": [
+        {
+          "id": "go-tu-nhien-thuong-mai-pho-bien-viet-nam",
+          "name": "Gỗ tự nhiên thương mại phổ biến ở Việt Nam",
+          "keywords": "gỗ tự nhiên thương mại phổ biến ở việt nam",
+          "children": [
+            {
+              "id": "go-nhap-khau-pho-bien",
+              "name": "Gỗ nhập khẩu phổ biến",
+              "keywords": "gỗ nhập khẩu phổ biến",
+              "children": [
+                {
+                  "id": "go-oc-cho",
+                  "name": "Gỗ Óc chó (Walnut)",
+                  "keywords": "gỗ óc chó, walnut"
+                },
+                {
+                  "id": "go-soi",
+                  "name": "Gỗ Sồi (Oak)",
+                  "keywords": "gỗ sồi, oak"
+                },
+                {
+                  "id": "go-tan-bi",
+                  "name": "Gỗ Tần bì (Ash)",
+                  "keywords": "gỗ tần bì, ash"
+                },
+                {
+                  "id": "go-de-gai",
+                  "name": "Gỗ Dẻ gai (Beech)",
+                  "keywords": "gỗ dẻ gai, beech"
+                },
+                {
+                  "id": "go-phong",
+                  "name": "Gỗ Phong (Maple)",
+                  "keywords": "gỗ phong, gỗ thích, maple"
+                },
+                {
+                  "id": "go-thong",
+                  "name": "Gỗ Thông (Pine)",
+                  "keywords": "gỗ thông, pine"
+                },
+                {
+                  "id": "go-gia-ty",
+                  "name": "Gỗ Giá Tỵ (Teak)",
+                  "keywords": "gỗ giá tỵ, gỗ tếch, teak"
+                },
+                {
+                  "id": "go-bach-duong",
+                  "name": "Gỗ Bạch Dương (Birch)",
+                  "keywords": "gỗ bạch dương, birch"
+                },
+                {
+                  "id": "go-duong",
+                  "name": "Gỗ Dương (Poplar)",
+                  "keywords": "gỗ dương, poplar"
+                },
+                {
+                  "id": "go-tran",
+                  "name": "Gỗ Trăn (Alder)",
+                  "keywords": "gỗ trăn, alder"
+                },
+                {
+                  "id": "go-anh-dao",
+                  "name": "Gỗ Anh Đào (Cherry)",
+                  "keywords": "gỗ anh đào, cherry"
+                },
+                {
+                  "id": "go-doan",
+                  "name": "Gỗ Đoạn (Basswood)",
+                  "keywords": "gỗ đoạn, basswood"
+                },
+                {
+                  "id": "go-ho-dao",
+                  "name": "Gỗ Hồ Đào (Hickory)",
+                  "keywords": "gỗ hồ đào, hickory"
+                },
+                {
+                  "id": "go-du",
+                  "name": "Gỗ Du (Elm)",
+                  "keywords": "gỗ du, elm"
+                },
+                {
+                  "id": "go-tuyet-tung-do-canada",
+                  "name": "Gỗ Tuyết tùng đỏ Canada (Western Red Cedar)",
+                  "keywords": "gỗ tuyết tùng đỏ canada, western red cedar"
+                },
+                {
+                  "id": "go-lim-nam-phi",
+                  "name": "Gỗ Lim Nam Phi (Lim Tali)",
+                  "keywords": "gỗ lim nam phi, lim tali, lim xanh"
+                },
+                {
+                  "id": "go-go-do-nam-phi",
+                  "name": "Gỗ Gõ đỏ Nam Phi (Doussie/Pachyloba)",
+                  "keywords": "gỗ gõ đỏ nam phi, doussie, pachy, cà te châu phi"
+                },
+                {
+                  "id": "go-huong-da-nam-phi",
+                  "name": "Gỗ Hương Đá Nam Phi (Padouk)",
+                  "keywords": "gỗ padouk, hương đá nam phi, hương đỏ nam phi"
+                },
+                {
+                  "id": "go-huong-lao",
+                  "name": "Gỗ Hương Lào",
+                  "keywords": "gỗ hương đá, hương lào"
+                },
+                {
+                  "id": "go-cam-nam-phi",
+                  "name": "Gỗ Cẩm Nam Phi",
+                  "keywords": "gỗ cẩm lai nam phi,gỗ cẩm keva"
+                }
+              ]
+            },
+            {
+              "id": "go-rung-trong-pho-bien",
+              "name": "Gỗ rừng trồng phổ biến",
+              "keywords": "gỗ rừng trông phổ biến",
+              "children": [
+                {
+                  "id": "go-tram-keo",
+                  "name": "Gỗ Keo / Gỗ Tràm (Acacia)",
+                  "keywords": "gỗ tràm, gỗ keo, acacia"
+                },
+                {
+                  "id": "go-cao-su",
+                  "name": "Gỗ Cao Su",
+                  "keywords": "gỗ cao su"
+                },
+                {
+                  "id": "go-bach-dan",
+                  "name": "Gỗ Bạch đàn",
+                  "keywords": "gỗ bạch đàn, gỗ khuynh diệp"
+                },
+                {
+                  "id": "go-mo",
+                  "name": "Gỗ Mỡ",
+                  "keywords": "gỗ mỡ"
+                },
+                {
+                  "id": "go-bo-de",
+                  "name": "Gỗ Bồ Đề",
+                  "keywords": "gỗ bồ đề, cánh kiến trắng"
+                },
+                {
+                  "id": "go-thong-ban-dia",
+                  "name": "Gỗ Thông (bản địa)",
+                  "keywords": "gỗ thông việt, thông ba lá, thông đuôi ngựa, xà nu"
+                },
+                {
+                  "id": "go-sa-moc",
+                  "name": "Gỗ Sa Mộc (Sa mu)",
+                  "keywords": "gỗ sa mộc, sa mu"
+                },
+                {
+                  "id": "go-gao",
+                  "name": "Gỗ Gáo",
+                  "keywords": "gỗ gáo"
+                },
+                {
+                  "id": "go-xoan",
+                  "name": "Gỗ Xoan",
+                  "keywords": "gỗ xoan, xoan ta, sầu đông, thầu đông"
+                },
+                {
+                  "id": "go-mit",
+                  "name": "Gỗ Mít",
+                  "keywords": "gỗ mít"
+                },
+                {
+                  "id": "go-xa-cu",
+                  "name": "Gỗ Xà Cừ",
+                  "keywords": "gỗ xà cừ"
+                },
+                {
+                  "id": "go-lat-hoa",
+                  "name": "Gỗ Lát Hoa",
+                  "keywords": "gỗ lát hoa"
+                },
+                {
+                  "id": "go-gioi-xanh",
+                  "name": "Gỗ Giổi Xanh",
+                  "keywords": "gỗ giổi xanh, dỗi xanh"
+                },
+                {
+                  "id": "go-me-tay",
+                  "name": "Gỗ Me Tây",
+                  "keywords": "gỗ me tây, muồng tím, muồng ngủ"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "phan-loai-go-tu-nhien-viet-nam",
+          "name": "Phân loại gỗ tự nhiên ở Việt Nam",
+          "keywords": "phân loại gỗ tự nhiên ở việt nam",
+          "children": [
+            {
+              "id": "nhom-go-bao-ton",
+              "name": "Nhóm gỗ quý hiếm, nguy cấp",
+              "keywords": "gỗ quý hiếm, nguy cấp",
+              "children": [
+                {
+                  "id": "go-nhom-1a",
+                  "name": "Gỗ Nhóm IA",
+                  "keywords": "gỗ nhóm ia, gỗ nhóm 1a",
+                  "children": [
+                    {
+                      "id": "go-bach-xanh",
+                      "name": "Gỗ Bách Xanh",
+                      "keywords": "gỗ bách xanh, pơ mu giả"
+                    },
+                    {
+                      "id": "go-thong-do",
+                      "name": "Gỗ Thông Đỏ",
+                      "keywords": "gỗ thông đỏ"
+                    },
+                    {
+                      "id": "go-phi-ba-mui",
+                      "name": "Gỗ Phỉ Ba Mũi",
+                      "keywords": "gỗ phỉ ba mũi, phỉ 3 mũi"
+                    },
+                    {
+                      "id": "go-thong-tre",
+                      "name": "Gỗ Thông Tre",
+                      "keywords": "gỗ thông tre"
+                    },
+                    {
+                      "id": "go-thong-pa-co",
+                      "name": "Gỗ Thông Pà Cò",
+                      "keywords": "gỗ thông pà cò, thông pà cò"
+                    },
+                    {
+                      "id": "go-thong-da-lat",
+                      "name": "Gỗ Thông Đà Lạt",
+                      "keywords": "gỗ thông đà lạt, thông đà lạt"
+                    },
+                    {
+                      "id": "go-thong-nuoc",
+                      "name": "Gỗ Thông Nước",
+                      "keywords": "gỗ thông nước, thủy tùng"
+                    },
+                    {
+                      "id": "go-hinh-da-voi",
+                      "name": "Gỗ Hinh Đá Vôi",
+                      "keywords": "gỗ hinh đá vôi, hinh"
+                    },
+                    {
+                      "id": "go-sam-bong",
+                      "name": "Gỗ Sam Bông",
+                      "keywords": "gỗ sam bông"
+                    },
+                    {
+                      "id": "go-sam-lanh",
+                      "name": "Gỗ Sam Lạnh",
+                      "keywords": "gỗ sam lạnh"
+                    },
+                    {
+                      "id": "go-tram",
+                      "name": "Gỗ Trầm (gió bầu)",
+                      "keywords": "gỗ trầm, dó bầu, gió bầu, trầm hương"
+                    },
+                    {
+                      "id": "go-hoang-dan",
+                      "name": "Gỗ Hoàng Đàn",
+                      "keywords": "gỗ hoàng đàn"
+                    },
+                    {
+                      "id": "go-thong-hai-la-det",
+                      "name": "Gỗ Thông Hai Lá Dẹt",
+                      "keywords": "gỗ thông hai lá dẹt, thông 2 lá dẹt"
+                    }
+                  ]
+                },
+                {
+                  "id": "go-nhom-2a",
+                  "name": "Gỗ Nhóm IIA",
+                  "keywords": "gỗ nhóm iia, gỗ nhóm 2a",
+                  "children": [
+                    {
+                      "id": "go-cam-lai",
+                      "name": "Gỗ Cẩm Lai",
+                      "keywords": "gỗ cẩm lai"
+                    },
+                    {
+                      "id": "go-cam-lai-ba-ria",
+                      "name": "Gỗ Cẩm Lai Bà Rịa",
+                      "keywords": "gỗ cẩm lai bà rịa"
+                    },
+                    {
+                      "id": "go-cam-lai-dong-nai",
+                      "name": "Gỗ Cẩm Lai Đồng Nai",
+                      "keywords": "gỗ cẩm lai đồng nai"
+                    },
+                    {
+                      "id": "go-go-do",
+                      "name": "Gỗ Gõ Đỏ",
+                      "keywords": "gỗ gõ đỏ, hồ bì, cà te"
+                    },
+                    {
+                      "id": "go-gu-mat",
+                      "name": "Gỗ Gụ Mật",
+                      "keywords": "gỗ gụ mật, gõ mật"
+                    },
+                    {
+                      "id": "go-gu-lau",
+                      "name": "Gỗ Gụ Lau",
+                      "keywords": "gỗ gụ lau, gõ lau"
+                    },
+                    {
+                      "id": "go-dang-huong",
+                      "name": "Gỗ Dáng Hương",
+                      "keywords": "gỗ dáng hương, giáng hương"
+                    },
+                    {
+                      "id": "go-dang-huong-cam-bot",
+                      "name": "Gỗ Dáng Hương Căm Bốt",
+                      "keywords": "gỗ dáng hương căm bốt, giáng hương campuchia"
+                    },
+                    {
+                      "id": "go-dang-huong-mat-chim",
+                      "name": "Gỗ Dáng Hương Mắt Chim",
+                      "keywords": "gỗ dáng hương mắt chim"
+                    },
+                    {
+                      "id": "go-lat-hoa",
+                      "name": "Gỗ Lát Hoa",
+                      "keywords": "gỗ lát hoa"
+                    },
+                    {
+                      "id": "go-lat-da-dong",
+                      "name": "Gỗ Lát Da Đồng",
+                      "keywords": "gỗ lát da đồng"
+                    },
+                    {
+                      "id": "go-lat-chun",
+                      "name": "Gỗ Lát Chun",
+                      "keywords": "gỗ lát chun"
+                    },
+                    {
+                      "id": "go-trac",
+                      "name": "Gỗ Trắc",
+                      "keywords": "gỗ trắc"
+                    },
+                    {
+                      "id": "go-trac-day",
+                      "name": "Gỗ Trắc Dây",
+                      "keywords": "gỗ trắc dây"
+                    },
+                    {
+                      "id": "go-trac-cam-bot",
+                      "name": "Gỗ Trắc Căm Bốt",
+                      "keywords": "gỗ trắc căm bốt, gỗ trắc campuchia"
+                    },
+                    {
+                      "id": "go-po-mu",
+                      "name": "Gỗ Pơ mu",
+                      "keywords": "gỗ pơ mu"
+                    },
+                    {
+                      "id": "go-mun",
+                      "name": "Gỗ Mun",
+                      "keywords": "gỗ mun"
+                    },
+                    {
+                      "id": "go-mun-soc",
+                      "name": "Gỗ Mun Sọc",
+                      "keywords": "gỗ mun sọc"
+                    },
+                    {
+                      "id": "go-dinh",
+                      "name": "Gỗ Đinh",
+                      "keywords": "gỗ đinh"
+                    },
+                    {
+                      "id": "go-sen-mat",
+                      "name": "Gỗ Sến Mật",
+                      "keywords": "gỗ sến mật"
+                    },
+                    {
+                      "id": "go-nghien",
+                      "name": "Gỗ Nghiến",
+                      "keywords": "gỗ nghiến, kiêng"
+                    },
+                    {
+                      "id": "go-lim-xanh",
+                      "name": "Gỗ Lim Xanh",
+                      "keywords": "gỗ lim xanh, lim"
+                    },
+                    {
+                      "id": "go-kim-giao",
+                      "name": "Gỗ Kim Giao",
+                      "keywords": "gỗ kim giao"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "nhom-go-thuong-mai",
+              "name": "Phân loại theo tính chất gỗ",
+              "keywords": "phân loại theo tính chất gỗ",
+              "children": [
+                {
+                  "id": "go-nhom-1",
+                  "name": "Gỗ Nhóm I",
+                  "keywords": "gỗ nhóm i, gỗ nhóm 1",
+                  "children": [
+                    {
+                      "id": "go-bang-lang-cuom",
+                      "name": "Gỗ Bằng Lăng Cườm",
+                      "keywords": "gỗ bằng lăng cườm, thao lao cườm"
+                    },
+                    {
+                      "id": "go-cam-lai",
+                      "name": "Gỗ Cẩm Lai",
+                      "keywords": "gỗ cẩm lai"
+                    },
+                    {
+                      "id": "go-cam-lai-ba-ria",
+                      "name": "Gỗ Cẩm Lai Bà Rịa",
+                      "keywords": "gỗ cẩm lai bà rịa"
+                    },
+                    {
+                      "id": "go-cam-lai-dong-nai",
+                      "name": "Gỗ Cẩm Lai Đồng Nai",
+                      "keywords": "gỗ cẩm lai đồng nai"
+                    },
+                    {
+                      "id": "go-cam-lien",
+                      "name": "Gỗ Cẩm Liên",
+                      "keywords": "gỗ cẩm liên, cà gần"
+                    },
+                    {
+                      "id": "go-cam-thi",
+                      "name": "Gỗ Cẩm Thị",
+                      "keywords": "gỗ cẩm thị"
+                    },
+                    {
+                      "id": "go-dang-huong",
+                      "name": "Gỗ Dáng Hương",
+                      "keywords": "gỗ dáng hương, giáng hương"
+                    },
+                    {
+                      "id": "go-dang-huong-cam-bot",
+                      "name": "Gỗ Dáng Hương Căm Bốt",
+                      "keywords": "gỗ dáng hương căm bốt, giáng hương campuchia"
+                    },
+                    {
+                      "id": "go-dang-huong-mat-chim",
+                      "name": "Gỗ Dáng Hương Mắt Chim",
+                      "keywords": "gỗ dáng hương mắt chim"
+                    },
+                    {
+                      "id": "go-dang-huong-qua-lon",
+                      "name": "Gỗ Dáng Hương Quả Lớn",
+                      "keywords": "gỗ dáng hương quả lớn"
+                    },
+                    {
+                      "id": "go-du-sam",
+                      "name": "Gỗ Du Sam",
+                      "keywords": "gỗ du sam, ngò tùng"
+                    },
+                    {
+                      "id": "go-du-sam-cao-bang",
+                      "name": "Gỗ Du Sam Cao Bằng",
+                      "keywords": "gỗ du sam cao bằng"
+                    },
+                    {
+                      "id": "go-go-do",
+                      "name": "Gỗ Gõ Đỏ",
+                      "keywords": "gỗ gõ đỏ, hồ bì, cà te"
+                    },
+                    {
+                      "id": "go-gu",
+                      "name": "Gỗ Gụ",
+                      "keywords": "gỗ gụ"
+                    },
+                    {
+                      "id": "go-gu-mat",
+                      "name": "Gỗ Gụ Mật",
+                      "keywords": "gỗ gụ mật, gõ mật"
+                    },
+                    {
+                      "id": "go-gu-lau",
+                      "name": "Gỗ Gụ Lau",
+                      "keywords": "gỗ gụ lau, gõ lau"
+                    },
+                    {
+                      "id": "go-hoang-dan",
+                      "name": "Gỗ Hoàng Đàn",
+                      "keywords": "gỗ hoàng đàn"
+                    },
+                    {
+                      "id": "go-hue-moc",
+                      "name": "Gỗ Huệ Mộc",
+                      "keywords": "gỗ huệ mộc"
+                    },
+                    {
+                      "id": "go-huynh-duong",
+                      "name": "Gỗ Huỳnh Đường",
+                      "keywords": "gỗ huỳnh đường"
+                    },
+                    {
+                      "id": "go-huong-tia",
+                      "name": "Gỗ Hương Tía",
+                      "keywords": "gỗ hương tía"
+                    },
+                    {
+                      "id": "go-lat-hoa",
+                      "name": "Gỗ Lát Hoa",
+                      "keywords": "gỗ lát hoa"
+                    },
+                    {
+                      "id": "go-lat-da-dong",
+                      "name": "Gỗ Lát Da Đồng",
+                      "keywords": "gỗ lát da đồng"
+                    },
+                    {
+                      "id": "go-lat-chun",
+                      "name": "Gỗ Lát Chun",
+                      "keywords": "gỗ lát chun"
+                    },
+                    {
+                      "id": "go-lat-xanh",
+                      "name": "Gỗ Lát Xanh",
+                      "keywords": "gỗ lát xanh"
+                    },
+                    {
+                      "id": "go-lat-long",
+                      "name": "Gỗ Lát Lông",
+                      "keywords": "gỗ lát lông"
+                    },
+                    {
+                      "id": "go-may-lay",
+                      "name": "Gỗ Mạy Lay",
+                      "keywords": "gỗ mạy lay"
+                    },
+                    {
+                      "id": "go-mun-sung",
+                      "name": "Gỗ Mun Sừng",
+                      "keywords": "gỗ mun sừng"
+                    },
+                    {
+                      "id": "go-mun-soc",
+                      "name": "Gỗ Mun Sọc",
+                      "keywords": "gỗ mun sọc"
+                    },
+                    {
+                      "id": "go-muong-den",
+                      "name": "Gỗ Muồng Đen",
+                      "keywords": "gỗ muồng đen"
+                    },
+                    {
+                      "id": "go-po-mu",
+                      "name": "Gỗ Pơ Mu",
+                      "keywords": "gỗ pơ mu"
+                    },
+                    {
+                      "id": "go-sa-mu-dau",
+                      "name": "Gỗ Sa Mu Dầu",
+                      "keywords": "gỗ sa mu dầu, sa mộc dầu"
+                    },
+                    {
+                      "id": "go-son-huyet",
+                      "name": "Gỗ Sơn Huyết",
+                      "keywords": "gỗ sơn huyết"
+                    },
+                    {
+                      "id": "go-sua",
+                      "name": "Gỗ Sưa",
+                      "keywords": "gỗ sưa"
+                    },
+                    {
+                      "id": "go-thong-re",
+                      "name": "Gỗ Thông Ré",
+                      "keywords": "gỗ thông ré"
+                    },
+                    {
+                      "id": "go-thong-tre",
+                      "name": "Gỗ Thông Tre",
+                      "keywords": "gỗ thông tre"
+                    },
+                    {
+                      "id": "go-trai-nam-bo",
+                      "name": "Gỗ Trai Nam Bộ",
+                      "keywords": "gỗ trai nam bộ"
+                    },
+                    {
+                      "id": "go-trac-nam-bo",
+                      "name": "Gỗ Trắc Nam Bộ",
+                      "keywords": "gỗ trắc nam bộ"
+                    },
+                    {
+                      "id": "go-trac-den",
+                      "name": "Gỗ Trắc Đen",
+                      "keywords": "gỗ trắc đen"
+                    },
+                    {
+                      "id": "go-trac-cam-bot",
+                      "name": "Gỗ Trắc Căm Bốt",
+                      "keywords": "gỗ trắc căm bốt, gỗ trắc campuchia"
+                    },
+                    {
+                      "id": "go-tram-huong",
+                      "name": "Gỗ Trầm Hương",
+                      "keywords": "gỗ trầm hương, dó bầu"
+                    },
+                    {
+                      "id": "go-trac-vang",
+                      "name": "Gỗ Trắc Vàng",
+                      "keywords": "gỗ trắc vàng"
+                    }
+                  ]
+                },
+                {
+                  "id": "go-nhom-2",
+                  "name": "Gỗ Nhóm II",
+                  "keywords": "gỗ nhóm ii, gỗ nhóm 2",
+                  "children": [
+                    {
+                      "id": "go-cam-xe",
+                      "name": "Gỗ Cẩm Xe",
+                      "keywords": "gỗ cẩm xe"
+                    },
+                    {
+                      "id": "go-da-da",
+                      "name": "Gỗ Da Đá",
+                      "keywords": "gỗ da đá"
+                    },
+                    {
+                      "id": "go-dau-den",
+                      "name": "Gỗ Dầu Đen",
+                      "keywords": "gỗ dầu đen"
+                    },
+                    {
+                      "id": "go-dinh",
+                      "name": "Gỗ Dinh",
+                      "keywords": "gỗ dinh"
+                    },
+                    {
+                      "id": "go-dinh-gan-ga",
+                      "name": "Gỗ Dinh Gan Gà",
+                      "keywords": "gỗ dinh gan gà"
+                    },
+                    {
+                      "id": "go-dinh-khet",
+                      "name": "Gỗ Dinh Khét",
+                      "keywords": "gỗ dinh khét"
+                    },
+                    {
+                      "id": "go-dinh-mat",
+                      "name": "Gỗ Dinh Mật",
+                      "keywords": "gỗ dinh mật"
+                    },
+                    {
+                      "id": "go-dinh-thoi",
+                      "name": "Gỗ Dinh Thối",
+                      "keywords": "gỗ dinh thối"
+                    },
+                    {
+                      "id": "go-dinh-vang",
+                      "name": "Gỗ Dinh Vàng",
+                      "keywords": "gỗ dinh vàng"
+                    },
+                    {
+                      "id": "go-dinh-vang-hoa-binh",
+                      "name": "Gỗ Dinh Vàng Hòa Bình",
+                      "keywords": "gỗ dinh vàng hòa bình"
+                    },
+                    {
+                      "id": "go-dinh-xanh",
+                      "name": "Gỗ Dinh Xanh",
+                      "keywords": "gỗ dinh xanh"
+                    },
+                    {
+                      "id": "go-lim-xanh",
+                      "name": "Gỗ Lim Xanh",
+                      "keywords": "gỗ lim xanh, lim"
+                    },
+                    {
+                      "id": "go-nghien",
+                      "name": "Gỗ Nghiến",
+                      "keywords": "gỗ nghiến, kiêng"
+                    },
+                    {
+                      "id": "go-kien-kien",
+                      "name": "Gỗ Kiền Kiền",
+                      "keywords": "gỗ kiền kiền"
+                    },
+                    {
+                      "id": "go-sang-dao",
+                      "name": "Gỗ Săng Đào",
+                      "keywords": "gỗ săng đào"
+                    },
+                    {
+                      "id": "go-sao-den",
+                      "name": "Gỗ Sao Đen",
+                      "keywords": "gỗ sao đen"
+                    },
+                    {
+                      "id": "go-sao-xanh",
+                      "name": "Gỗ Sao Xanh",
+                      "keywords": "gỗ sao xanh, nạp ốc"
+                    },
+                    {
+                      "id": "go-sen-mat",
+                      "name": "Gỗ Sến Mật",
+                      "keywords": "gỗ sến mật"
+                    },
+                    {
+                      "id": "go-sen-cat",
+                      "name": "Gỗ Sến Cát",
+                      "keywords": "gỗ sến cát"
+                    },
+                    {
+                      "id": "go-sen-trang",
+                      "name": "Gỗ Sến Trắng",
+                      "keywords": "gỗ sến trắng"
+                    },
+                    {
+                      "id": "go-tau-mat",
+                      "name": "Gỗ Táu Mật",
+                      "keywords": "gỗ táu mật"
+                    },
+                    {
+                      "id": "go-tau-nui",
+                      "name": "Gỗ Táu Núi",
+                      "keywords": "gỗ táu núi"
+                    },
+                    {
+                      "id": "go-tau-nuoc",
+                      "name": "Gỗ Táu Nước",
+                      "keywords": "gỗ táu nước"
+                    },
+                    {
+                      "id": "go-tau-mat-quy",
+                      "name": "Gỗ Táu Mắt Quỷ",
+                      "keywords": "gỗ táu mắt quỷ"
+                    },
+                    {
+                      "id": "go-trai-ly",
+                      "name": "Gỗ Trai Lý",
+                      "keywords": "gỗ trai lý"
+                    },
+                    {
+                      "id": "go-xoay",
+                      "name": "Gỗ Xoay",
+                      "keywords": "gỗ xoay, nai sai mét"
+                    },
+                    {
+                      "id": "go-vap",
+                      "name": "Gỗ Vắp",
+                      "keywords": "gỗ vắp, dõi"
+                    }
+                  ]
+                },
+                {
+                  "id": "go-nhom-3",
+                  "name": "Gỗ Nhóm III",
+                  "keywords": "gỗ nhóm iii, gỗ nhóm 3",
+                  "children": [
+                    {
+                      "id": "go-bang-lang-nuoc",
+                      "name": "Gỗ Bằng Lăng Nước",
+                      "keywords": "gỗ bằng lăng nước"
+                    },
+                    {
+                      "id": "go-bang-lang-tia",
+                      "name": "Gỗ Bằng Lăng Tía",
+                      "keywords": "gỗ bằng lăng tía"
+                    },
+                    {
+                      "id": "go-binh-linh",
+                      "name": "Gỗ Bình Linh",
+                      "keywords": "gỗ bình linh"
+                    },
+                    {
+                      "id": "go-ca-chac",
+                      "name": "Gỗ Cà Chắc",
+                      "keywords": "gỗ cà chắc, cà chí"
+                    },
+                    {
+                      "id": "go-ca-oi",
+                      "name": "Gỗ Cà Ổi",
+                      "keywords": "gỗ cà ổi"
+                    },
+                    {
+                      "id": "go-chai",
+                      "name": "Gỗ Chai",
+                      "keywords": "gỗ chai"
+                    },
+                    {
+                      "id": "go-cho-chi",
+                      "name": "Gỗ Chò Chỉ",
+                      "keywords": "gỗ chò chỉ"
+                    },
+                    {
+                      "id": "go-cho-chai",
+                      "name": "Gỗ Chò Chai",
+                      "keywords": "gỗ chò chai"
+                    },
+                    {
+                      "id": "go-chua-khet",
+                      "name": "Gỗ Chua Khét",
+                      "keywords": "gỗ chua khét"
+                    },
+                    {
+                      "id": "go-chu",
+                      "name": "Gỗ Chự",
+                      "keywords": "gỗ chự, dự"
+                    },
+                    {
+                      "id": "go-chieu-lieu-xanh",
+                      "name": "Gỗ Chiêu Liêu Xanh",
+                      "keywords": "gỗ chiêu liêu xanh, chiu liu xanh"
+                    },
+                    {
+                      "id": "go-dau-vang",
+                      "name": "Gỗ Dâu Vàng",
+                      "keywords": "gỗ dâu vàng"
+                    },
+                    {
+                      "id": "go-huynh",
+                      "name": "Gỗ Huỳnh",
+                      "keywords": "gỗ huỳnh, huẩn"
+                    },
+                    {
+                      "id": "go-lat-khet",
+                      "name": "Gỗ Lát Khét",
+                      "keywords": "gỗ lát khét"
+                    },
+                    {
+                      "id": "go-lau-tau",
+                      "name": "Gỗ Lau Táu",
+                      "keywords": "gỗ lau táu"
+                    },
+                    {
+                      "id": "go-loai-thu",
+                      "name": "Gỗ Loại Thụ",
+                      "keywords": "gỗ loại thụ"
+                    },
+                    {
+                      "id": "go-re-mit",
+                      "name": "Gỗ Re Mít",
+                      "keywords": "gỗ re mít"
+                    },
+                    {
+                      "id": "go-sang-le",
+                      "name": "Gỗ Săng Lẻ",
+                      "keywords": "gỗ săng lẻ"
+                    },
+                    {
+                      "id": "go-sao-den",
+                      "name": "Gỗ Sao Đen",
+                      "keywords": "gỗ sao đen"
+                    },
+                    {
+                      "id": "go-sao-hai-nam",
+                      "name": "Gỗ Sao Hải Nam",
+                      "keywords": "gỗ sao hải nam, sao lá to, kiền kiền nghệ tĩnh"
+                    },
+                    {
+                      "id": "go-tech",
+                      "name": "Gỗ Tếch",
+                      "keywords": "gỗ tếch, gia tỵ"
+                    },
+                    {
+                      "id": "go-truong-mat",
+                      "name": "Gỗ Trường Mật",
+                      "keywords": "gỗ trường mật"
+                    },
+                    {
+                      "id": "go-truong-chua",
+                      "name": "Gỗ Trường Chua",
+                      "keywords": "gỗ trường chua"
+                    },
+                    {
+                      "id": "go-ven-ven-vang",
+                      "name": "Gỗ Vên Vên Vàng",
+                      "keywords": "gỗ vên vên vàng, dên dên"
+                    },
+                    {
+                      "id": "go-bach-khac",
+                      "name": "Gỗ Bạch Khạc",
+                      "keywords": "gỗ bạch khạc"
+                    },
+                    {
+                      "id": "go-dau-song",
+                      "name": "Gỗ Dầu Song",
+                      "keywords": "gỗ dầu song"
+                    }
+                  ]
+                },
+                {
+                  "id": "go-nhom-4",
+                  "name": "Gỗ Nhóm IV",
+                  "keywords": "gỗ nhóm iv, gỗ nhóm 4",
+                  "children": [
+                    {
+                      "id": "go-boi-loi",
+                      "name": "Gỗ Bời Lời",
+                      "keywords": "gỗ bời lời"
+                    },
+                    {
+                      "id": "go-boi-loi-vang",
+                      "name": "Gỗ Bời Lời Vàng",
+                      "keywords": "gỗ bời lời vàng"
+                    },
+                    {
+                      "id": "go-ca-duoi",
+                      "name": "Gỗ Cà Duối",
+                      "keywords": "gỗ cà duối"
+                    },
+                    {
+                      "id": "go-chac-khe",
+                      "name": "Gỗ Chặc Khế",
+                      "keywords": "gỗ chặc khế"
+                    },
+                    {
+                      "id": "go-chau-chau",
+                      "name": "Gỗ Chau Chau",
+                      "keywords": "gỗ chau chau, côm lông"
+                    },
+                    {
+                      "id": "go-dau-mit",
+                      "name": "Gỗ Dầu Mít",
+                      "keywords": "gỗ dầu mít"
+                    },
+                    {
+                      "id": "go-dau-long",
+                      "name": "Gỗ Dầu Lông",
+                      "keywords": "gỗ dầu lông"
+                    },
+                    {
+                      "id": "go-dau-song-nang",
+                      "name": "Gỗ Dầu Song Nàng",
+                      "keywords": "gỗ dầu song nàng"
+                    },
+                    {
+                      "id": "go-dau-tra-beng",
+                      "name": "Gỗ Dầu Trà Beng",
+                      "keywords": "gỗ dầu trà beng"
+                    },
+                    {
+                      "id": "go-goi-nep",
+                      "name": "Gỗ Gội Nếp",
+                      "keywords": "gỗ gội nếp"
+                    },
+                    {
+                      "id": "go-goi-trung-bo",
+                      "name": "Gỗ Gội Trung Bộ",
+                      "keywords": "gỗ gội trung bộ"
+                    },
+                    {
+                      "id": "go-goi-dau",
+                      "name": "Gỗ Gội Dầu",
+                      "keywords": "gỗ gội dầu"
+                    },
+                    {
+                      "id": "go-gioi",
+                      "name": "Gỗ Giổi",
+                      "keywords": "gỗ giổi"
+                    },
+                    {
+                      "id": "go-ha-nu",
+                      "name": "Gỗ Hà Nu",
+                      "keywords": "gỗ hà nu"
+                    },
+                    {
+                      "id": "go-hong-tung",
+                      "name": "Gỗ Hồng Tùng",
+                      "keywords": "gỗ hồng tùng, hoàng đàn gia"
+                    },
+                    {
+                      "id": "go-kim-giao",
+                      "name": "Gỗ Kim Giao",
+                      "keywords": "gỗ kim giao"
+                    },
+                    {
+                      "id": "go-khao-tia",
+                      "name": "Gỗ Kháo Tía",
+                      "keywords": "gỗ kháo tía, re vàng"
+                    },
+                    {
+                      "id": "go-khao-dau",
+                      "name": "Gỗ Kháo Dầu",
+                      "keywords": "gỗ kháo dầu"
+                    },
+                    {
+                      "id": "go-long-nao",
+                      "name": "Gỗ Long Não",
+                      "keywords": "gỗ long não, dạ hương"
+                    },
+                    {
+                      "id": "go-mit",
+                      "name": "Gỗ Mít",
+                      "keywords": "gỗ mít"
+                    },
+                    {
+                      "id": "go-mo",
+                      "name": "Gỗ Mỡ",
+                      "keywords": "gỗ mỡ"
+                    },
+                    {
+                      "id": "go-re-huong",
+                      "name": "Gỗ Re Hương",
+                      "keywords": "gỗ re hương"
+                    },
+                    {
+                      "id": "go-re-xanh",
+                      "name": "Gỗ Re Xanh",
+                      "keywords": "gỗ re xanh, nhè xanh"
+                    },
+                    {
+                      "id": "go-re-do",
+                      "name": "Gỗ Re Đỏ",
+                      "keywords": "gỗ re đỏ"
+                    },
+                    {
+                      "id": "go-re-gung",
+                      "name": "Gỗ Re Gừng",
+                      "keywords": "gỗ re gừng"
+                    },
+                    {
+                      "id": "go-sen-bo-bo",
+                      "name": "Gỗ Sến Bo Bo",
+                      "keywords": "gỗ sến bo bo"
+                    },
+                    {
+                      "id": "go-sen-do",
+                      "name": "Gỗ Sến Đỏ",
+                      "keywords": "gỗ sến đỏ"
+                    },
+                    {
+                      "id": "go-su",
+                      "name": "Gỗ Sụ",
+                      "keywords": "gỗ sụ"
+                    },
+                    {
+                      "id": "go-so-do-cong",
+                      "name": "Gỗ So Đo Công",
+                      "keywords": "gỗ so đo công, lo bò"
+                    },
+                    {
+                      "id": "go-thong-ba-la",
+                      "name": "Gỗ Thông Ba Lá",
+                      "keywords": "gỗ thông ba lá, ngô 3 lá"
+                    },
+                    {
+                      "id": "go-thong-nang",
+                      "name": "Gỗ Thông Nàng",
+                      "keywords": "gỗ thông nàng, bạch tùng"
+                    }
+                  ]
+                },
+                {
+                  "id": "go-nhom-5",
+                  "name": "Gỗ Nhóm V",
+                  "keywords": "gỗ nhóm v, gỗ nhóm 5",
+                  "children": [
+                    {
+                      "id": "go-ban-xe",
+                      "name": "Gỗ Bản Xe",
+                      "keywords": "gỗ bản xe"
+                    },
+                    {
+                      "id": "go-boi-loi-giay",
+                      "name": "Gỗ Bời Lời Giấy",
+                      "keywords": "gỗ bời lời giấy"
+                    },
+                    {
+                      "id": "go-ca-bu",
+                      "name": "Gỗ Ca Bu",
+                      "keywords": "gỗ ca bu"
+                    },
+                    {
+                      "id": "go-cho-long",
+                      "name": "Gỗ Chò Lông",
+                      "keywords": "gỗ chò lông"
+                    },
+                    {
+                      "id": "go-cho-xanh",
+                      "name": "Gỗ Chò Xanh",
+                      "keywords": "gỗ chò xanh"
+                    },
+                    {
+                      "id": "go-cho-xot",
+                      "name": "Gỗ Chò Xót",
+                      "keywords": "gỗ chò xót"
+                    },
+                    {
+                      "id": "go-chom-chom",
+                      "name": "Gỗ Chôm Chôm",
+                      "keywords": "gỗ chôm chôm"
+                    },
+                    {
+                      "id": "go-chum-bao",
+                      "name": "Gỗ Chùm Bao",
+                      "keywords": "gỗ chùm bao"
+                    },
+                    {
+                      "id": "go-cong-tia",
+                      "name": "Gỗ Còng Tía",
+                      "keywords": "gỗ còng tía"
+                    },
+                    {
+                      "id": "go-cong-trang",
+                      "name": "Gỗ Còng Trắng",
+                      "keywords": "gỗ còng trắng"
+                    },
+                    {
+                      "id": "go-cong-chim",
+                      "name": "Gỗ Còng Chìm",
+                      "keywords": "gỗ còng chìm"
+                    },
+                    {
+                      "id": "go-dai-ngua",
+                      "name": "Gỗ Dái Ngựa",
+                      "keywords": "gỗ dái ngựa"
+                    },
+                    {
+                      "id": "go-dau",
+                      "name": "Gỗ Dầu",
+                      "keywords": "gỗ dầu"
+                    },
+                    {
+                      "id": "go-dau-rai",
+                      "name": "Gỗ Dầu Rái",
+                      "keywords": "gỗ dầu rái"
+                    },
+                    {
+                      "id": "go-dau-chai",
+                      "name": "Gỗ Dầu Chai",
+                      "keywords": "gỗ dầu chai"
+                    },
+                    {
+                      "id": "go-dau-do",
+                      "name": "Gỗ Dầu Đỏ",
+                      "keywords": "gỗ dầu đỏ"
+                    },
+                    {
+                      "id": "go-dau-nuoc",
+                      "name": "Gỗ Dầu Nước",
+                      "keywords": "gỗ dầu nước"
+                    },
+                    {
+                      "id": "go-dau-son",
+                      "name": "Gỗ Dầu Sơn",
+                      "keywords": "gỗ dầu sơn"
+                    },
+                    {
+                      "id": "go-gie-gai",
+                      "name": "Gỗ Giẻ Gai",
+                      "keywords": "gỗ giẻ gai"
+                    },
+                    {
+                      "id": "go-gie-gai-hat-nho",
+                      "name": "Gỗ Giẻ Gai Hạt Nhỏ",
+                      "keywords": "gỗ giẻ gai hạt nhỏ"
+                    },
+                    {
+                      "id": "go-gie-thom",
+                      "name": "Gỗ Giẻ Thơm",
+                      "keywords": "gỗ giẻ thơm"
+                    },
+                    {
+                      "id": "go-gie-cau",
+                      "name": "Gỗ Giẻ Cau",
+                      "keywords": "gỗ giẻ cau"
+                    },
+                    {
+                      "id": "go-gie-cuong",
+                      "name": "Gỗ Giẻ Cuống",
+                      "keywords": "gỗ giẻ cuống"
+                    },
+                    {
+                      "id": "go-gie-den",
+                      "name": "Gỗ Giẻ Đen",
+                      "keywords": "gỗ giẻ đen"
+                    },
+                    {
+                      "id": "go-gie-do",
+                      "name": "Gỗ Giẻ Đỏ",
+                      "keywords": "gỗ giẻ đỏ"
+                    },
+                    {
+                      "id": "go-gie-mo-ga",
+                      "name": "Gỗ Giẻ Mỡ Gà",
+                      "keywords": "gỗ giẻ mỡ gà"
+                    },
+                    {
+                      "id": "go-gie-xanh",
+                      "name": "Gỗ Giẻ Xanh",
+                      "keywords": "gỗ giẻ xanh"
+                    },
+                    {
+                      "id": "go-gie-soi",
+                      "name": "Gỗ Giẻ Sồi",
+                      "keywords": "gỗ giẻ sồi, sồi vàng"
+                    },
+                    {
+                      "id": "go-gie-de-xi",
+                      "name": "Gỗ Giẻ Đề Xi",
+                      "keywords": "gỗ giẻ đề xi"
+                    },
+                    {
+                      "id": "go-goi-te",
+                      "name": "Gỗ Gội Tẻ",
+                      "keywords": "gỗ gội tẻ, gội gác"
+                    },
+                    {
+                      "id": "go-hoang-linh",
+                      "name": "Gỗ Hoàng Linh",
+                      "keywords": "gỗ hoàng linh"
+                    },
+                    {
+                      "id": "go-khao-mat",
+                      "name": "Gỗ Kháo Mật",
+                      "keywords": "gỗ kháo mật"
+                    },
+                    {
+                      "id": "go-ke",
+                      "name": "Gỗ Ké",
+                      "keywords": "gỗ ké, khé"
+                    },
+                    {
+                      "id": "go-ke-duoi-dong",
+                      "name": "Gỗ Kè Đuôi Dông",
+                      "keywords": "gỗ kè đuôi dông"
+                    },
+                    {
+                      "id": "go-ken",
+                      "name": "Gỗ Kẹn",
+                      "keywords": "gỗ kẹn"
+                    },
+                    {
+                      "id": "go-lim-vang",
+                      "name": "Gỗ Lim Vang",
+                      "keywords": "gỗ lim vang, lim xẹt"
+                    },
+                    {
+                      "id": "go-loi-tho",
+                      "name": "Gỗ Lõi Thọ",
+                      "keywords": "gỗ lõi thọ"
+                    },
+                    {
+                      "id": "go-muong",
+                      "name": "Gỗ Muồng",
+                      "keywords": "gỗ muồng, muồng cánh dán"
+                    },
+                    {
+                      "id": "go-muong-gan",
+                      "name": "Gỗ Muồng Gân",
+                      "keywords": "gỗ muồng gân"
+                    },
+                    {
+                      "id": "go-mo-go",
+                      "name": "Gỗ Mò Gỗ",
+                      "keywords": "gỗ mò gỗ"
+                    },
+                    {
+                      "id": "go-ma-sua",
+                      "name": "Gỗ Mạ Sưa",
+                      "keywords": "gỗ mạ sưa"
+                    },
+                    {
+                      "id": "go-nang",
+                      "name": "Gỗ Nang",
+                      "keywords": "gỗ nang"
+                    },
+                    {
+                      "id": "go-nhan-rung",
+                      "name": "Gỗ Nhãn Rừng",
+                      "keywords": "gỗ nhãn rừng"
+                    },
+                    {
+                      "id": "go-phi-lao",
+                      "name": "Gỗ Phi Lao",
+                      "keywords": "gỗ phi lao, dương liễu"
+                    },
+                    {
+                      "id": "go-re-bau",
+                      "name": "Gỗ Re Bầu",
+                      "keywords": "gỗ re bầu"
+                    },
+                    {
+                      "id": "go-sa-moc",
+                      "name": "Gỗ Sa Mộc",
+                      "keywords": "gỗ sa mộc"
+                    },
+                    {
+                      "id": "go-sau-sau",
+                      "name": "Gỗ Sau Sau",
+                      "keywords": "gỗ sau sau, táu hậu"
+                    },
+                    {
+                      "id": "go-sang-tau",
+                      "name": "Gỗ Săng Táu",
+                      "keywords": "gỗ săng táu"
+                    },
+                    {
+                      "id": "go-sang-da",
+                      "name": "Gỗ Săng Đá",
+                      "keywords": "gỗ săng đá"
+                    },
+                    {
+                      "id": "go-sang-trang",
+                      "name": "Gỗ Săng Trắng",
+                      "keywords": "gỗ săng trắng"
+                    },
+                    {
+                      "id": "go-soi-da",
+                      "name": "Gỗ Sồi Đá",
+                      "keywords": "gỗ sồi đá, sồi ghè"
+                    },
+                    {
+                      "id": "go-seu",
+                      "name": "Gỗ Sếu",
+                      "keywords": "gỗ sếu, áp ảnh"
+                    },
+                    {
+                      "id": "go-thanh-nganh",
+                      "name": "Gỗ Thành Ngạnh",
+                      "keywords": "gỗ thành ngạnh"
+                    },
+                    {
+                      "id": "go-tram-sung",
+                      "name": "Gỗ Tràm Sừng",
+                      "keywords": "gỗ tràm sừng"
+                    },
+                    {
+                      "id": "go-tram-tia",
+                      "name": "Gỗ Tràm Tía",
+                      "keywords": "gỗ tràm tía"
+                    },
+                    {
+                      "id": "go-thich",
+                      "name": "Gỗ Thích",
+                      "keywords": "gỗ thích, thích 10"
+                    },
+                    {
+                      "id": "go-thieu-rung",
+                      "name": "Gỗ Thiều Rừng",
+                      "keywords": "gỗ thiều rừng, vải thiều"
+                    },
+                    {
+                      "id": "go-thong-duoi-ngua",
+                      "name": "Gỗ Thông Đuôi Ngựa",
+                      "keywords": "gỗ thông đuôi ngựa, thông tàu"
+                    },
+                    {
+                      "id": "go-thong-nhua",
+                      "name": "Gỗ Thông Nhựa",
+                      "keywords": "gỗ thông nhựa, thông ta"
+                    },
+                    {
+                      "id": "go-to-hap-dien-bien",
+                      "name": "Gỗ Tô Hạp Điện Biên",
+                      "keywords": "gỗ tô hạp điện biên"
+                    },
+                    {
+                      "id": "go-vai-guoc",
+                      "name": "Gỗ Vải Guốc",
+                      "keywords": "gỗ vải guốc"
+                    },
+                    {
+                      "id": "go-vang-kieng",
+                      "name": "Gỗ Vàng Kiêng",
+                      "keywords": "gỗ vàng kiêng"
+                    },
+                    {
+                      "id": "go-vung",
+                      "name": "Gỗ Vừng",
+                      "keywords": "gỗ vừng"
+                    },
+                    {
+                      "id": "go-xa-cu",
+                      "name": "Gỗ Xà Cừ",
+                      "keywords": "gỗ xà cừ"
+                    },
+                    {
+                      "id": "go-xoai",
+                      "name": "Gỗ Xoài",
+                      "keywords": "gỗ xoài"
+                    }
+                  ]
+                },
+                {
+                  "id": "go-nhom-6",
+                  "name": "Gỗ Nhóm VI",
+                  "keywords": "gỗ nhóm vi, gỗ nhóm 6",
+                  "children": [
+                    {
+                      "id": "go-ba-khia",
+                      "name": "Gỗ Ba Khía",
+                      "keywords": "gỗ ba khía"
+                    },
+                    {
+                      "id": "go-bach-dan-chanh",
+                      "name": "Gỗ Bạch Đàn Chanh",
+                      "keywords": "gỗ bạch đàn chanh"
+                    },
+                    {
+                      "id": "go-bach-dan-do",
+                      "name": "Gỗ Bạch Đàn Đỏ",
+                      "keywords": "gỗ bạch đàn đỏ"
+                    },
+                    {
+                      "id": "go-bach-dan-lieu",
+                      "name": "Gỗ Bạch Đàn Liễu",
+                      "keywords": "gỗ bạch đàn liễu"
+                    },
+                    {
+                      "id": "go-bach-dan-trang",
+                      "name": "Gỗ Bạch Đàn Trắng",
+                      "keywords": "gỗ bạch đàn trắng"
+                    },
+                    {
+                      "id": "go-bua-la-thuon",
+                      "name": "Gỗ Bứa Lá Thuôn",
+                      "keywords": "gỗ bứa lá thuôn"
+                    },
+                    {
+                      "id": "go-bua-nha",
+                      "name": "Gỗ Bứa Nhà",
+                      "keywords": "gỗ bứa nhà"
+                    },
+                    {
+                      "id": "go-bua-nui",
+                      "name": "Gỗ Bứa Núi",
+                      "keywords": "gỗ bứa núi"
+                    },
+                    {
+                      "id": "go-bo-ket-gia",
+                      "name": "Gỗ Bồ Kết Giả",
+                      "keywords": "gỗ bồ kết giả"
+                    },
+                    {
+                      "id": "go-cang-lo",
+                      "name": "Gỗ Cáng Lò",
+                      "keywords": "gỗ cáng lò"
+                    },
+                    {
+                      "id": "go-cay",
+                      "name": "Gỗ Cầy",
+                      "keywords": "gỗ cầy, kơ nia"
+                    },
+                    {
+                      "id": "go-cheo-tia",
+                      "name": "Gỗ Chẹo Tía",
+                      "keywords": "gỗ chẹo tía"
+                    },
+                    {
+                      "id": "go-chieu-lieu",
+                      "name": "Gỗ Chiêu Liêu",
+                      "keywords": "gỗ chiêu liêu, chiu liu"
+                    },
+                    {
+                      "id": "go-cho-nep",
+                      "name": "Gỗ Chò Nếp",
+                      "keywords": "gỗ chò nếp"
+                    },
+                    {
+                      "id": "go-cho-nau",
+                      "name": "Gỗ Chò Nâu",
+                      "keywords": "gỗ chò nâu"
+                    },
+                    {
+                      "id": "go-cho-nhai",
+                      "name": "Gỗ Chò Nhai",
+                      "keywords": "gỗ chò nhai, râm"
+                    },
+                    {
+                      "id": "go-cho-oi",
+                      "name": "Gỗ Chò Ổi",
+                      "keywords": "gỗ chò ổi, chò nước"
+                    },
+                    {
+                      "id": "go-da",
+                      "name": "Gỗ Da",
+                      "keywords": "gỗ da"
+                    },
+                    {
+                      "id": "go-duoc",
+                      "name": "Gỗ Đước",
+                      "keywords": "gỗ đước"
+                    },
+                    {
+                      "id": "go-hau-phat",
+                      "name": "Gỗ Hậu Phát",
+                      "keywords": "gỗ hậu phát, quế lợn"
+                    },
+                    {
+                      "id": "go-khao-chuong",
+                      "name": "Gỗ Kháo Chuông",
+                      "keywords": "gỗ kháo chuông"
+                    },
+                    {
+                      "id": "go-khao",
+                      "name": "Gỗ Kháo",
+                      "keywords": "gỗ kháo"
+                    },
+                    {
+                      "id": "go-khao-thoi",
+                      "name": "Gỗ Kháo Thối",
+                      "keywords": "gỗ kháo thối"
+                    },
+                    {
+                      "id": "go-khao-vang",
+                      "name": "Gỗ Kháo Vàng",
+                      "keywords": "gỗ kháo vàng"
+                    },
+                    {
+                      "id": "go-khe",
+                      "name": "Gỗ Khế",
+                      "keywords": "gỗ khế"
+                    },
+                    {
+                      "id": "go-long-mang",
+                      "name": "Gỗ Lòng Mang",
+                      "keywords": "gỗ lòng mang"
+                    },
+                    {
+                      "id": "go-mang-kieng",
+                      "name": "Gỗ Mang Kiêng",
+                      "keywords": "gỗ mang kiêng"
+                    },
+                    {
+                      "id": "go-ma-nham",
+                      "name": "Gỗ Mã Nhâm",
+                      "keywords": "gỗ mã nhâm"
+                    },
+                    {
+                      "id": "go-ma-tien",
+                      "name": "Gỗ Mã Tiền",
+                      "keywords": "gỗ mã tiền"
+                    },
+                    {
+                      "id": "go-mau-cho",
+                      "name": "Gỗ Máu Chó",
+                      "keywords": "gỗ máu chó, huyết muông"
+                    },
+                    {
+                      "id": "go-man-rung",
+                      "name": "Gỗ Mận Rừng",
+                      "keywords": "gỗ mận rừng"
+                    },
+                    {
+                      "id": "go-mam",
+                      "name": "Gỗ Mắm",
+                      "keywords": "gỗ mắm"
+                    },
+                    {
+                      "id": "go-mac-nieng",
+                      "name": "Gỗ Mắc Niễng",
+                      "keywords": "gỗ mắc niễng"
+                    },
+                    {
+                      "id": "go-mit-nai",
+                      "name": "Gỗ Mít Nài",
+                      "keywords": "gỗ mít nài"
+                    },
+                    {
+                      "id": "go-mu-u",
+                      "name": "Gỗ Mù U",
+                      "keywords": "gỗ mù u"
+                    },
+                    {
+                      "id": "go-muom",
+                      "name": "Gỗ Muỗm",
+                      "keywords": "gỗ muỗm"
+                    },
+                    {
+                      "id": "go-nho-noi",
+                      "name": "Gỗ Nho Nồi",
+                      "keywords": "gỗ nho nồi, nho nghệ"
+                    },
+                    {
+                      "id": "go-nhoi",
+                      "name": "Gỗ Nhội",
+                      "keywords": "gỗ nhội, lội"
+                    },
+                    {
+                      "id": "go-nong-heo",
+                      "name": "Gỗ Nọng Heo",
+                      "keywords": "gỗ nọng heo, chàm ổi, hôi"
+                    },
+                    {
+                      "id": "go-phay",
+                      "name": "Gỗ Phay",
+                      "keywords": "gỗ phay"
+                    },
+                    {
+                      "id": "go-quao",
+                      "name": "Gỗ Quao",
+                      "keywords": "gỗ quao"
+                    },
+                    {
+                      "id": "go-que",
+                      "name": "Gỗ Quế",
+                      "keywords": "gỗ quế"
+                    },
+                    {
+                      "id": "go-que-xay-lan",
+                      "name": "Gỗ Quế Xây Lan",
+                      "keywords": "gỗ quế xây lan"
+                    },
+                    {
+                      "id": "go-rang-rang-da",
+                      "name": "Gỗ Ràng Ràng Đá",
+                      "keywords": "gỗ ràng ràng đá"
+                    },
+                    {
+                      "id": "go-rang-rang-mit",
+                      "name": "Gỗ Ràng Ràng Mít",
+                      "keywords": "gỗ ràng ràng mít"
+                    },
+                    {
+                      "id": "go-rang-rang-mat",
+                      "name": "Gỗ Ràng Ràng Mật",
+                      "keywords": "gỗ ràng ràng mật"
+                    },
+                    {
+                      "id": "go-rang-rang-tia",
+                      "name": "Gỗ Ràng Ràng Tía",
+                      "keywords": "gỗ ràng ràng tía"
+                    },
+                    {
+                      "id": "go-re",
+                      "name": "Gỗ Re",
+                      "keywords": "gỗ re"
+                    },
+                    {
+                      "id": "go-sang",
+                      "name": "Gỗ Săng",
+                      "keywords": "gỗ săng"
+                    },
+                    {
+                      "id": "go-sau",
+                      "name": "Gỗ Sấu",
+                      "keywords": "gỗ sấu"
+                    },
+                    {
+                      "id": "go-sau-tia",
+                      "name": "Gỗ Sấu Tía",
+                      "keywords": "gỗ sấu tía"
+                    },
+                    {
+                      "id": "go-soi",
+                      "name": "Gỗ Sồi",
+                      "keywords": "gỗ sồi"
+                    },
+                    {
+                      "id": "go-soi-phang",
+                      "name": "Gỗ Sồi Phẳng",
+                      "keywords": "gỗ sồi phẳng, giẻ phẳng"
+                    },
+                    {
+                      "id": "go-soi-vang-mep",
+                      "name": "Gỗ Sồi Vàng Mép",
+                      "keywords": "gỗ sồi vàng mép"
+                    },
+                    {
+                      "id": "go-sang-bop",
+                      "name": "Gỗ Săng Bóp",
+                      "keywords": "gỗ săng bóp, lá ráp"
+                    },
+                    {
+                      "id": "go-tram-hong",
+                      "name": "Gỗ Trám Hồng",
+                      "keywords": "gỗ trám hồng, cà na"
+                    },
+                    {
+                      "id": "go-tram",
+                      "name": "Gỗ Tràm",
+                      "keywords": "gỗ tràm"
+                    },
+                    {
+                      "id": "go-thoi-ba",
+                      "name": "Gỗ Thôi Ba",
+                      "keywords": "gỗ thôi ba"
+                    },
+                    {
+                      "id": "go-thoi-chanh",
+                      "name": "Gỗ Thôi Chanh",
+                      "keywords": "gỗ thôi chanh"
+                    },
+                    {
+                      "id": "go-thi-rung",
+                      "name": "Gỗ Thị Rừng",
+                      "keywords": "gỗ thị rừng"
+                    },
+                    {
+                      "id": "go-trin",
+                      "name": "Gỗ Trín",
+                      "keywords": "gỗ trín"
+                    },
+                    {
+                      "id": "go-vay-oc",
+                      "name": "Gỗ Vảy Ốc",
+                      "keywords": "gỗ vảy ốc"
+                    },
+                    {
+                      "id": "go-vang-re",
+                      "name": "Gỗ Vàng Rè",
+                      "keywords": "gỗ vàng rè, vàng danh"
+                    },
+                    {
+                      "id": "go-voi-thuoc",
+                      "name": "Gỗ Vối Thuốc",
+                      "keywords": "gỗ vối thuốc"
+                    },
+                    {
+                      "id": "go-vu-huong",
+                      "name": "Gỗ Vù Hương",
+                      "keywords": "gỗ vù hương, gù hương"
+                    },
+                    {
+                      "id": "go-xoan-ta",
+                      "name": "Gỗ Xoan Ta",
+                      "keywords": "gỗ xoan ta"
+                    },
+                    {
+                      "id": "go-xoan-nhu",
+                      "name": "Gỗ Xoan Nhừ",
+                      "keywords": "gỗ xoan nhừ"
+                    },
+                    {
+                      "id": "go-xoan-dao",
+                      "name": "Gỗ Xoan Đào",
+                      "keywords": "gỗ xoan đào"
+                    },
+                    {
+                      "id": "go-xoan-moc",
+                      "name": "Gỗ Xoan Mộc",
+                      "keywords": "gỗ xoan mộc"
+                    },
+                    {
+                      "id": "go-xuong-ca",
+                      "name": "Gỗ Xương Cá",
+                      "keywords": "gỗ xương cá"
+                    }
+                  ]
+                },
+                {
+                  "id": "go-nhom-7",
+                  "name": "Gỗ Nhóm VII",
+                  "keywords": "gỗ nhóm vii, gỗ nhóm 7",
+                  "children": [
+                    {
+                      "id": "go-cao-su",
+                      "name": "Gỗ Cao su",
+                      "keywords": "gỗ cao su"
+                    },
+                    {
+                      "id": "go-ca-lo",
+                      "name": "Gỗ Cả lồ",
+                      "keywords": "gỗ cả lồ"
+                    },
+                    {
+                      "id": "go-cam",
+                      "name": "Gỗ Cám",
+                      "keywords": "gỗ cám"
+                    },
+                    {
+                      "id": "go-choai",
+                      "name": "Gỗ Choai",
+                      "keywords": "gỗ choai, bàng nhút"
+                    },
+                    {
+                      "id": "go-chan-chim",
+                      "name": "Gỗ Chân chim",
+                      "keywords": "gỗ chân chim"
+                    },
+                    {
+                      "id": "go-com-la-bac",
+                      "name": "Gỗ Côm lá bạc",
+                      "keywords": "gỗ côm lá bạc"
+                    },
+                    {
+                      "id": "go-com-tang",
+                      "name": "Gỗ Côm tầng",
+                      "keywords": "gỗ côm tầng"
+                    },
+                    {
+                      "id": "go-dung-nam",
+                      "name": "Gỗ Dung nam",
+                      "keywords": "gỗ dung nam"
+                    },
+                    {
+                      "id": "go-gao-vang",
+                      "name": "Gỗ Gáo vàng",
+                      "keywords": "gỗ gáo vàng"
+                    },
+                    {
+                      "id": "go-gie-bop",
+                      "name": "Gỗ Giẻ bộp",
+                      "keywords": "gỗ giẻ bộp"
+                    },
+                    {
+                      "id": "go-gie-trang",
+                      "name": "Gỗ Giẻ trắng",
+                      "keywords": "gỗ giẻ trắng"
+                    },
+                    {
+                      "id": "go-hong-rung",
+                      "name": "Gỗ Hồng rừng",
+                      "keywords": "gỗ hồng rừng"
+                    },
+                    {
+                      "id": "go-hoang-mang-la-to",
+                      "name": "Gỗ Hoàng mang lá to",
+                      "keywords": "gỗ hoàng mang lá to"
+                    },
+                    {
+                      "id": "go-hong-quan",
+                      "name": "Gỗ Hồng quân",
+                      "keywords": "gỗ hồng quân, bồ quân, mùng quân"
+                    },
+                    {
+                      "id": "go-lanh-nganh-hoi",
+                      "name": "Gỗ Lành ngạnh hôi",
+                      "keywords": "gỗ lành ngạnh hôi, thành ngạnh hôi"
+                    },
+                    {
+                      "id": "go-long-bang",
+                      "name": "Gỗ Lọng bàng",
+                      "keywords": "gỗ lọng bàng"
+                    },
+                    {
+                      "id": "go-loi-khoai",
+                      "name": "Gỗ Lõi khoai",
+                      "keywords": "gỗ lõi khoai"
+                    },
+                    {
+                      "id": "go-me",
+                      "name": "Gỗ Me",
+                      "keywords": "gỗ me, chua me"
+                    },
+                    {
+                      "id": "go-my",
+                      "name": "Gỗ Mý",
+                      "keywords": "gỗ mý"
+                    },
+                    {
+                      "id": "go-ma",
+                      "name": "Gỗ Mã",
+                      "keywords": "gỗ mã"
+                    },
+                    {
+                      "id": "go-mo-cua",
+                      "name": "Gỗ Mò cua",
+                      "keywords": "gỗ mò cua, mù cua, sữa"
+                    },
+                    {
+                      "id": "go-ngat",
+                      "name": "Gỗ Ngát",
+                      "keywords": "gỗ ngát"
+                    },
+                    {
+                      "id": "go-phay-vi",
+                      "name": "Gỗ Phay vi",
+                      "keywords": "gỗ phay vi"
+                    },
+                    {
+                      "id": "go-phoi-bo",
+                      "name": "Gỗ Phổi bò",
+                      "keywords": "gỗ phổi bò"
+                    },
+                    {
+                      "id": "go-ru-ri",
+                      "name": "Gỗ Rù rì",
+                      "keywords": "gỗ rù rì"
+                    },
+                    {
+                      "id": "go-rang-vi",
+                      "name": "Gỗ Răng vi",
+                      "keywords": "gỗ răng vi"
+                    },
+                    {
+                      "id": "go-sang-mau",
+                      "name": "Gỗ Săng máu",
+                      "keywords": "gỗ săng máu"
+                    },
+                    {
+                      "id": "go-sang",
+                      "name": "Gỗ Sảng",
+                      "keywords": "gỗ sảng, săng vè"
+                    },
+                    {
+                      "id": "go-sang-may",
+                      "name": "Gỗ Sâng mây",
+                      "keywords": "gỗ sâng mây"
+                    },
+                    {
+                      "id": "go-so-ba",
+                      "name": "Gỗ Sở bà",
+                      "keywords": "gỗ sở bà"
+                    },
+                    {
+                      "id": "go-so-con-quay",
+                      "name": "Gỗ Sổ con quay",
+                      "keywords": "gỗ sổ con quay"
+                    },
+                    {
+                      "id": "go-soi-bop",
+                      "name": "Gỗ Sồi bộp",
+                      "keywords": "gỗ sồi bộp"
+                    },
+                    {
+                      "id": "go-soi-trang",
+                      "name": "Gỗ Sồi trắng",
+                      "keywords": "gỗ sồi trắng"
+                    },
+                    {
+                      "id": "go-sui",
+                      "name": "Gỗ Sui",
+                      "keywords": "gỗ sui"
+                    },
+                    {
+                      "id": "go-tram-den",
+                      "name": "Gỗ Trám đen",
+                      "keywords": "gỗ trám đen"
+                    },
+                    {
+                      "id": "go-tram-trang",
+                      "name": "Gỗ Trám trắng",
+                      "keywords": "gỗ trám trắng"
+                    },
+                    {
+                      "id": "go-tau-muoi",
+                      "name": "Gỗ Táu muối",
+                      "keywords": "gỗ táu muối"
+                    },
+                    {
+                      "id": "go-thung",
+                      "name": "Gỗ Thung",
+                      "keywords": "gỗ thung"
+                    },
+                    {
+                      "id": "go-tai-nghe",
+                      "name": "Gỗ Tai nghé",
+                      "keywords": "gỗ tai nghé, tai trâu"
+                    },
+                    {
+                      "id": "go-thung-muc",
+                      "name": "Gỗ Thừng mực",
+                      "keywords": "gỗ thừng mực"
+                    },
+                    {
+                      "id": "go-than-mat",
+                      "name": "Gỗ Thàn mát",
+                      "keywords": "gỗ thàn mát"
+                    },
+                    {
+                      "id": "go-thau-tau",
+                      "name": "Gỗ Thầu tấu",
+                      "keywords": "gỗ thầu tấu"
+                    },
+                    {
+                      "id": "go-uoi",
+                      "name": "Gỗ Ươi",
+                      "keywords": "gỗ ươi"
+                    },
+                    {
+                      "id": "go-vang-trung",
+                      "name": "Gỗ Vang trứng",
+                      "keywords": "gỗ vang trứng"
+                    },
+                    {
+                      "id": "go-vang-anh",
+                      "name": "Gỗ Vàng anh",
+                      "keywords": "gỗ vàng anh, hoàng anh"
+                    },
+                    {
+                      "id": "go-xoan-tay",
+                      "name": "Gỗ Xoan tây",
+                      "keywords": "gỗ xoan tây, phượng vĩ"
+                    }
+                  ]
+                },
+                {
+                  "id": "go-nhom-8",
+                  "name": "Gỗ Nhóm VIII",
+                  "keywords": "gỗ nhóm viii, gỗ nhóm 8",
+                  "children": [
+                    {
+                      "id": "go-ba-bet",
+                      "name": "Gỗ Ba bét",
+                      "keywords": "gỗ ba bét"
+                    },
+                    {
+                      "id": "go-ba-soi",
+                      "name": "Gỗ Ba soi",
+                      "keywords": "gỗ ba soi"
+                    },
+                    {
+                      "id": "go-bay-thua",
+                      "name": "Gỗ Bay thưa",
+                      "keywords": "gỗ bay thưa"
+                    },
+                    {
+                      "id": "go-bo-de",
+                      "name": "Gỗ Bồ đề",
+                      "keywords": "gỗ bồ đề"
+                    },
+                    {
+                      "id": "go-bo-hon",
+                      "name": "Gỗ Bồ hòn",
+                      "keywords": "gỗ bồ hòn"
+                    },
+                    {
+                      "id": "go-bo-ket",
+                      "name": "Gỗ Bồ kết",
+                      "keywords": "gỗ bồ kết"
+                    },
+                    {
+                      "id": "go-bong-bac",
+                      "name": "Gỗ Bông bạc",
+                      "keywords": "gỗ bông bạc"
+                    },
+                    {
+                      "id": "go-bop",
+                      "name": "Gỗ Bộp",
+                      "keywords": "gỗ bộp, đa xanh"
+                    },
+                    {
+                      "id": "go-bo",
+                      "name": "Gỗ Bo",
+                      "keywords": "gỗ bo"
+                    },
+                    {
+                      "id": "go-bung-bi",
+                      "name": "Gỗ Bung bí",
+                      "keywords": "gỗ bung bí"
+                    },
+                    {
+                      "id": "go-chay",
+                      "name": "Gỗ Chay",
+                      "keywords": "gỗ chay"
+                    },
+                    {
+                      "id": "go-coc",
+                      "name": "Gỗ Cóc",
+                      "keywords": "gỗ cóc"
+                    },
+                    {
+                      "id": "go-coi",
+                      "name": "Gỗ Cơi",
+                      "keywords": "gỗ cơi"
+                    },
+                    {
+                      "id": "go-dau-da-bac",
+                      "name": "Gỗ Dâu da bắc",
+                      "keywords": "gỗ dâu da bắc"
+                    },
+                    {
+                      "id": "go-dau-da-xoan",
+                      "name": "Gỗ Dâu da xoan",
+                      "keywords": "gỗ dâu da xoan"
+                    },
+                    {
+                      "id": "go-dung-giay",
+                      "name": "Gỗ Dung giấy",
+                      "keywords": "gỗ dung giấy, dung"
+                    },
+                    {
+                      "id": "go-dang",
+                      "name": "Gỗ Dàng",
+                      "keywords": "gỗ dàng"
+                    },
+                    {
+                      "id": "go-duoi-rung",
+                      "name": "Gỗ Duối rừng",
+                      "keywords": "gỗ duối rừng"
+                    },
+                    {
+                      "id": "go-de",
+                      "name": "Gỗ Đề",
+                      "keywords": "gỗ đề"
+                    },
+                    {
+                      "id": "go-do-ngon",
+                      "name": "Gỗ Đỏ ngọn",
+                      "keywords": "gỗ đỏ ngọn, bông gòn"
+                    },
+                    {
+                      "id": "go-gao",
+                      "name": "Gỗ Gáo",
+                      "keywords": "gỗ gáo, roi, đào tiên"
+                    },
+                    {
+                      "id": "go-gao",
+                      "name": "Gỗ Gạo",
+                      "keywords": "gỗ gạo, thung"
+                    },
+                    {
+                      "id": "go-gon",
+                      "name": "Gỗ Gòn",
+                      "keywords": "gỗ gòn, bông gòn"
+                    },
+                    {
+                      "id": "go-gioi",
+                      "name": "Gỗ Gioi",
+                      "keywords": "gỗ gioi, roi, đào tiên"
+                    },
+                    {
+                      "id": "go-hu",
+                      "name": "Gỗ Hu",
+                      "keywords": "gỗ hu, thung"
+                    },
+                    {
+                      "id": "go-hu-long",
+                      "name": "Gỗ Hu lông",
+                      "keywords": "gỗ hu lông"
+                    },
+                    {
+                      "id": "go-hu-day",
+                      "name": "Gỗ Hu đay",
+                      "keywords": "gỗ hu đay"
+                    },
+                    {
+                      "id": "go-lai-rung",
+                      "name": "Gỗ Lai rừng",
+                      "keywords": "gỗ lai rừng"
+                    },
+                    {
+                      "id": "go-lai",
+                      "name": "Gỗ Lai",
+                      "keywords": "gỗ lai"
+                    },
+                    {
+                      "id": "go-loi",
+                      "name": "Gỗ Lôi",
+                      "keywords": "gỗ lôi"
+                    },
+                    {
+                      "id": "go-man-dia",
+                      "name": "Gỗ Mán đĩa",
+                      "keywords": "gỗ mán đĩa"
+                    },
+                    {
+                      "id": "go-man-dia-trau",
+                      "name": "Gỗ Mán đĩa trâu",
+                      "keywords": "gỗ mán đĩa trâu, muồng mít"
+                    },
+                    {
+                      "id": "go-mop",
+                      "name": "Gỗ Mốp",
+                      "keywords": "gỗ mốp"
+                    },
+                    {
+                      "id": "go-muong-trang",
+                      "name": "Gỗ Muồng trắng",
+                      "keywords": "gỗ muồng trắng"
+                    },
+                    {
+                      "id": "go-muong-gai",
+                      "name": "Gỗ Muồng gai",
+                      "keywords": "gỗ muồng gai, muống mít"
+                    },
+                    {
+                      "id": "go-nong",
+                      "name": "Gỗ Nóng",
+                      "keywords": "gỗ nóng"
+                    },
+                    {
+                      "id": "go-nuc-nac",
+                      "name": "Gỗ Núc nắc",
+                      "keywords": "gỗ núc nắc"
+                    },
+                    {
+                      "id": "go-ngoc-lan-tay",
+                      "name": "Gỗ Ngọc lan tây",
+                      "keywords": "gỗ ngọc lan tây"
+                    },
+                    {
+                      "id": "go-sung",
+                      "name": "Gỗ Sung",
+                      "keywords": "gỗ sung"
+                    },
+                    {
+                      "id": "go-soi-bac",
+                      "name": "Gỗ Sồi bấc",
+                      "keywords": "gỗ sồi bấc"
+                    },
+                    {
+                      "id": "go-so-dua",
+                      "name": "Gỗ So đũa",
+                      "keywords": "gỗ so đũa"
+                    },
+                    {
+                      "id": "go-sang-nuoc",
+                      "name": "Gỗ Sang nước",
+                      "keywords": "gỗ sang nước"
+                    },
+                    {
+                      "id": "go-thanh-that",
+                      "name": "Gỗ Thanh thất",
+                      "keywords": "gỗ thanh thất"
+                    },
+                    {
+                      "id": "go-trau",
+                      "name": "Gỗ Trẩu",
+                      "keywords": "gỗ trẩu"
+                    },
+                    {
+                      "id": "go-tung-trang",
+                      "name": "Gỗ Tung trắng",
+                      "keywords": "gỗ tung trắng"
+                    },
+                    {
+                      "id": "go-trom",
+                      "name": "Gỗ Trôm",
+                      "keywords": "gỗ trôm"
+                    },
+                    {
+                      "id": "go-vong",
+                      "name": "Gỗ Vông",
+                      "keywords": "gỗ vông"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "go-cong-nghiep",
+      "name": "Gỗ Công Nghiệp",
+      "keywords": "gỗ công nghiệp",
+      "children": [
+        {
+          "id": "van-pb",
+          "name": "Ván PB (Particle Board)",
+          "keywords": "ván pb, particle board, okal"
+        },
+        {
+          "id": "van-mfc",
+          "name": "Ván MFC (Melamine Faced Chipboard)",
+          "keywords": "ván mfc, ván dăm phủ melamine, melamine faced chipboard"
+        },
+        {
+          "id": "van-mdf",
+          "name": "Ván MDF (Medium Density Fiberboard)",
+          "keywords": "ván mdf, ván sợi mật độ trung bình, medium density fiberboard"
+        },
+        {
+          "id": "van-hdf",
+          "name": "Ván HDF (High Density Fiberboard)",
+          "keywords": "ván hdf, ván sợi mật độ cao, high density fiberboard"
+        },
+        {
+          "id": "van-cdf",
+          "name": "Ván Black HDF/CDF (Compact Density Fiberboard)",
+          "keywords": "ván black hdf, cdf, compact density fiberboard"
+        },
+        {
+          "id": "van-plywood",
+          "name": "Ván Plywood (ván ép / gỗ dán)",
+          "keywords": "ván plywood, ván ép, gỗ dán"
+        },
+        {
+          "id": "van-ghep-thanh",
+          "name": "Ván Ghép Thanh (Finger Joint)",
+          "keywords": "ván ghép thanh, finger joint"
+        },
+        {
+          "id": "van-osb",
+          "name": "Ván OSB (Oriented Strand Board)",
+          "keywords": "ván osb, ván dăm định hướng, oriented strand board"
+        },
+        {
+          "id": "van-blockboard",
+          "name": "Ván Ô Tim (Blockboard)",
+          "keywords": "ván ô tim, blockboard, ván lõi thanh"
+        },
+        {
+          "id": "van-wpc",
+          "name": "Ván WPC (Wood Plastic Composite)",
+          "keywords": "gỗ nhựa composite, ván nhựa gỗ, tấm gỗ nhựa wpc, wood plastic composite"
+        }
+      ]
+    },
+    {
+      "id": "phu-luc",
+      "name": "Phụ Lục",
+      "keywords": "phụ lục",
+      "children": [
+        {
+          "id": "say-go",
+          "name": "Sấy gỗ",
+          "keywords": "sấy gỗ"
+        },
+        {
+          "id": "keo-dan-go",
+          "name": "Keo dán gỗ",
+          "keywords": "keo dán gỗ"
+        },
+        {
+          "id": "son-go",
+          "name": "Sơn Gỗ",
+          "keywords": "sơn gỗ"
+        },
+        {
+          "id": "dau-lau-go",
+          "name": "Dầu lau gỗ",
+          "keywords": "dầu lau gỗ"
+        },
+        {
+          "id": "thuat-ngu-tieu-chuan",
+          "name": "Thuật ngữ - Tiêu chuẩn",
+          "keywords": "thuật ngữ, tiêu chuẩn, e1, e2, e3"
+        }
+      ]
+    }
+  ]
+}
